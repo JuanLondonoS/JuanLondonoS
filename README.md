@@ -1,5 +1,4 @@
-<h1>Hi, I'm Juan!
-  A <br/><a href="https://github.com/JuanLondonoS">Information Technology Student</a>
+<h1>Hi, I'm Juan! <br/><a href="https://github.com/JuanLondonoS">Information Technology Student</a>
 <h2>👨‍💻 Software Development Projects:</h2>
 
 - <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
