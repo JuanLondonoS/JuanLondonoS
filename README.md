@@ -2,7 +2,9 @@
 <h2>👨‍💻 IT Support Projects:</h2>
 
 - <b>Troubleshooting </b>
-  - [Troubleshooting Slow-Performance Issue](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Slow-Performance](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [IP Addressing]
+  - 
 - <b>Other Projects</b>
   - [Network Troubleshooting ](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
 - <b>Other Projects</b>
