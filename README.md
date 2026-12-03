@@ -6,11 +6,6 @@
   - [IP Addressing]
   - 
 - <b>Other Projects</b>
-  - [Network Troubleshooting ](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-
-<h2>📊 Data Projects:</h2>  
-- <b>In Process</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
 
 
 
